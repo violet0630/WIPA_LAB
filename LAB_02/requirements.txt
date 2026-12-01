@@ -1,0 +1,5 @@
+# 实验二：知识图谱子图抽取 + TransE 链接预测
+# 建议 Python ≥ 3.10；训练与评估默认使用 GPU（CUDA），CPU 亦可复现（较慢）
+torch>=2.0
+numpy>=1.24
+tqdm>=4.66
